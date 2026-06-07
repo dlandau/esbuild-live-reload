@@ -1,0 +1,30 @@
+{
+  "name": "esbuild-live-reload",
+  "version": "1.0.0",
+  "description": "Shared esbuild build driver + chokidar live-reload (SSE) for Rails apps. Watches JS/CSS/views/Ruby and reloads the browser on change.",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js"
+  },
+  "files": [
+    "index.js",
+    "client.js"
+  ],
+  "scripts": {
+    "test": "node -e \"require('./index.js'); require('./client.js'); console.log('ok')\""
+  },
+  "dependencies": {
+    "chokidar": "^4.0.3",
+    "picomatch": "^4.0.0"
+  },
+  "peerDependencies": {
+    "esbuild": ">=0.19"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dlandau/esbuild-live-reload.git"
+  },
+  "author": "Daniel Landau (https://github.com/dlandau)",
+  "license": "MIT"
+}
